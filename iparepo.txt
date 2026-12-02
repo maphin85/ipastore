@@ -1,0 +1,4 @@
+"https://repository.apptesters.org",
+"https://ipa.cypwn.xyz/cypwn.json",
+"https://ipa.thuthuatjb.com/view/read.php",
+"https://apps.nabzclan.vip/repos/altstore.php",
